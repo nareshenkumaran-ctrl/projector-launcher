@@ -88,7 +88,7 @@ class MainActivity : Activity() {
         val pm = packageManager
         val tiles = ArrayList<Tile>()
         tiles.add(Tile("settings", "Settings", getDrawable(android.R.drawable.ic_menu_preferences)) {
-            open(Intent(Settings.ACTION_SETTINGS), "Settings screen not available")
+            try {                 startActivity(Intent().setClassName("com.htc.luminaos", "com.htc.luminaos.activity.settings.MainSettingActivity"))             } catch (e: Exception) {                 open(Intent(Settings.ACTION_SETTINGS), "Settings screen not available")             }
         })
         tiles.add(Tile("store", "Play Store", icon("com.android.vending")) {
             open(pm.launchIntent("com.android.vending"), "Play Store is not installed")
