@@ -89,6 +89,9 @@ class MainActivity : Activity() {
         tiles.add(Tile("settings", "Settings", getDrawable(android.R.drawable.ic_menu_preferences)) {
             try {                 startActivity(Intent().setClassName("com.htc.luminaos", "com.htc.luminaos.activity.settings.MainSettingActivity"))             } catch (e: Exception) {                 open(Intent(Settings.ACTION_SETTINGS), "Settings screen not available")             }
         })
+                tiles.add(Tile("screencast", "Screencast", icon("com.htc.samescreen")) {
+            open(Intent().setClassName("com.htc.samescreen", "com.htc.samescreen.MainActivity"), "Screencast is not available")
+        })
         tiles.add(Tile("store", "Play Store", icon("com.android.vending")) {
             open(pm.launchIntent("com.android.vending"), "Play Store is not installed")
         })
