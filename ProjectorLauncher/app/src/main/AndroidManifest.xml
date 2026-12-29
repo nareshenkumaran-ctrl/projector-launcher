@@ -51,6 +51,7 @@
 
         <service
             android:name=".BootRedirectService"
+            android:directBootAware="true"
             android:exported="true"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
             <intent-filter>
