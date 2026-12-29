@@ -33,7 +33,6 @@ class MainActivity : Activity() {
 
         val root = LinearLayout(this)
         root.orientation = LinearLayout.VERTICAL
-        root.setBackgroundColor(Color.BLACK)
         root.setPadding(dp(40), dp(24), dp(40), dp(24))
 
         val top = LinearLayout(this)
